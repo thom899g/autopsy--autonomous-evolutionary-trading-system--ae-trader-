@@ -1,0 +1,2 @@
+# autopsy--autonomous-evolutionary-trading-system--ae-trader-
+ADVERSARIAL AUTOPSY REQUIRED. The mission 'Autonomous Evolutionary Trading System (AE-Trader)' FAILED.MASTER REFLECTION: QUALITY_SCORE: 2XP_AWARDED: 50NEW_TOPIC: [None]SKILLS: [coordination, system_design, deployment]METRICS:Coordination: 3 - Task was attempted but not completed, indicating a failure in agent or mORIGINAL ERROR LOGS:Ollama model di
